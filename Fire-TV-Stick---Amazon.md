@@ -19,6 +19,6 @@ This step by step guide is for learning purposes only, and demonstrates installi
 7. Inside the downloader folder find the master.zip file
 8. Click on the zip file and the plugin will install
 
-Notes:
+### Notes:
 
 Anyone who has an Amazon Fire TV Stick who is willing to contribute screenshots showing the process, please contact us.
