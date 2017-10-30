@@ -1,4 +1,8 @@
-Kodi Plugin that let's you watch almost all Anime in HD (720p/1080p where possible) for free!
+Welcome to the GitHub Wiki for the Original 9anime Kodi addon
+
+This is a Kodi addon that let's you watch almost all Anime in HD (720p/1080p where possible) for free!
+
+The 9anime addon is written in Python for Android; Windows; Linux and MacOS Kodi Hosts.
 
 
 ***
