@@ -20,7 +20,7 @@ The 9anime addon is written in Python for Android; Windows; Linux and MacOS Kodi
 
 * [Standard Installation](https://github.com/DxCx/plugin.video.9anime/wiki/Standard-Installation)
 * [Manual Installation](https://github.com/DxCx/plugin.video.9anime/wiki/Manual-Installation)
-* [Android TV Box](https://github.com/DxCx/plugin.video.9anime/wiki/Android-TV-Box)
+* [Android TV Box](https://github.com/DxCx/plugin.video.9anime/wiki/Install-on-Android-TV-Box)
 * [Fire TV Stick Amazon](https://github.com/DxCx/plugin.video.9anime/wiki/Fire-TV-Stick---Amazon)
 
 ### Screenshots:
