@@ -5,3 +5,4 @@ I would like to Thanks those who contributed so far:
  - [Cozmmando](https://github.com/Cozmmando)
  - [LordCorellon](https://github.com/LordCorellon)
  - [miasmaejuices](https://github.com/miasmaejuices)
+ - [SwagOtaku](https://github.com/SwagOtaku)
