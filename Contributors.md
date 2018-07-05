@@ -8,3 +8,4 @@ I would like to Thanks those who contributed so far:
  - [SwagOtaku](https://github.com/SwagOtaku)
  - [Prometheusx-git](https://github.com/Prometheusx-git)
  - [ThePyrotechnic](https://github.com/ThePyrotechnic)
+ - [xakiru](https://github.com/xakiru)
