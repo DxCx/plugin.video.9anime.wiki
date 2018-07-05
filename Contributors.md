@@ -6,3 +6,5 @@ I would like to Thanks those who contributed so far:
  - [LordCorellon](https://github.com/LordCorellon)
  - [miasmaejuices](https://github.com/miasmaejuices)
  - [SwagOtaku](https://github.com/SwagOtaku)
+ - [Prometheusx-git](https://github.com/Prometheusx-git)
+ - [ThePyrotechnic](https://github.com/ThePyrotechnic)
